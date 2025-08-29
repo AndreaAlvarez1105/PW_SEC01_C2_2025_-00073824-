@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./script.js"></script>
+    <title>HTML & CSS: Curso práctico avanzado</title>
+    <link rel="icon" type="image/png"
+        href="https://images.vexels.com/media/users/3/299032/isolated/preview/8d5d7bce7886f231f685b870af30ac2b-smiling-girl-using-laptop.png">
+</head>
+
+<body>
+    <header>
+        <h1 id="titulo-principal">HTML & CSS: Curso práctico avanzado</h1>
+    </header>
+
+    <div class="contenedor-botones">
+        <button class="boton" onclick="cambiarLayoutContenido()">Cambiar Orden Contenido</button>
+        <input type="text" id="nuevo-titulo" class="input-titulo" placeholder="Nuevo título de la página">
+        <button class="boton" onclick="cambiarTitulo()">Cambiar Título</button>
+        <button class="boton" onclick="cambiarColorDescripcion()">Cambiar Color Descripción</button>
+        <input type="text" id="url-imagen" class="input-titulo" placeholder="URL de la imagen">
+        <button class="boton" onclick="agregarImagen()">Agregar Imagen</button>
+    </div>
+
+    <main class="content">
+        <div class="contenido-principal">
+            <div class="seccion-izquierda">
+                <section class="seccion-datos-libro">
+                    <h2>Datos del libro</h2>
+                    <ul class="lista-datos-libro">
+                        <li><strong>Título:</strong> HTML & CSS: Curso práctico avanzado</li>
+                        <li><strong>Autor:</strong> Sergio Luján Mora</li>
+                        <li><strong>Editorial:</strong> Publicaciones Altaria</li>
+                        <li><strong>Año de publicación:</strong> 2015</li>
+                        <li><strong>ISBN:</strong> 978-84-944049-4-8</li>
+                    </ul>
+                    <div id="contenedor-imagen-dinamica"></div>
+                </section>
+            </div>
+
+            <div class="columna-derecha">
+                <section class="seccion-descripcion-libro">
+                    <h2 id="titulo-descripcion">Descripción del libro</h2>
+                    <div id="texto-descripcion">
+                        <p> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus porta convallis nisl, vel
+                            pretium lacus semper vehicula. Nulla facilisi. Nulla magna lectus, accumsan quis posuere a,
+                            cursus ac felis. Proin nunc ipsum, ornare vitae ex ac, dictum ultrices leo. Nam congue eu
+                            massa eget malesuada. Etiam varius efficitur eros quis pellentesque. Aliquam non justo
+                            commodo purus suscipit placerat non nec sapien. In sit amet enim eros. Suspendisse faucibus,
+                            mi at tempor consequat, erat leo semper sem, nec feugiat magna enim id nibh. </p>
+
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus porta convallis nisl, vel
+                            pretium lacus semper vehicula. </p>
+
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+                    </div>
+                </section>
+
+                <section class="seccion-contenido-libro">
+                    <h2>Contenido del libro</h2>
+                    <p class="intro-contenido">El contenido de este libro se estructura en tres apartados bien
+                        diferenciados:</p>
+
+                    <div class="secciones-contenido" id="secciones-contenido">
+                        <div class="columna-seccion">
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum id mi quis leo
+                                pulvinar finibus sed id magna. Aliquam non feugiat nunc. Quisque mollis iaculis nunc,
+                                quis fringilla odio auctor sed. Vestibulum mollis ipsum vitae velit varius tincidunt.
+                                Phasellus sapien arcu, hendrerit lobortis neque et, dictum hendrerit erat.Fusce mattis
+                                vestibulum erat, id commodo turpis pretium eget. Maecenas ac ex eu nulla mattis
+                                faucibus. Suspendisse libero arcu, blandit sed pretium id, commodo a justo. Nunc
+                                elementum ex et tristique condimentum. Nullam a euismod diam.</p>
+                        </div>
+
+                        <div class="columna-seccion">
+                            <p>Fusce mattis vestibulum erat, id commodo turpis pretium eget. Maecenas ac ex eu nulla
+                                mattis faucibus. Suspendisse libero arcu, blandit sed pretium id, commodo a justo. Nunc
+                                elementum ex et tristique condimentum. Nullam a euismod diam.</p>
+
+                            <p>Ut rutrum lorem ac finibus condimentum. Vestibulum orci orci, dignissim non maximus eu,
+                                varius vitae augue. Mauris vel interdum dolor. Cras laoreet enim vel rhoncus consequat.
+                                Nullam risus risus, aliquam a mollis a, maximus a risus. Nam risus nulla, ornare
+                                imperdiet velit at, semper condimentum nunc. </p>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
